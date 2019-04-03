@@ -1,4 +1,4 @@
-Welcome to the rudumb wiki!
+# Welcome to the rudumb wiki!
 
 You can see many documents on the project :
 
