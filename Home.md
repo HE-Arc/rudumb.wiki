@@ -6,5 +6,9 @@ You can see many documents on the project :
 - [Maquettes](https://github.com/HE-Arc/rudumb/wiki/Maquettes)
 - [UML Database](https://github.com/HE-Arc/rudumb/wiki/UML-Database)
 
+If you want to test the website, you can use the login :
+- Username : **admin**
+- Password : **admin**
+
 
 
